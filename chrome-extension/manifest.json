@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "Kreo Neural OS — Chrome Bridge",
+  "version": "1.0.0",
+  "description": "Enables Kreo AI Assistant to interact seamlessly with your existing normal Chrome profile, tabs, and authenticated sessions.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAp8Wk1Vbu+f8KDr6EYupWkH+ccrAeiX5EF8xeBLeJWAZRR15kov9kcoaFHf1gRiTQOxQ4l8/Qwz5rdF7HZV2Y9t3sVwXw+BYfRUpii7HyoIZunfC3VZIkmkNR5zv12QgEE4PYPYbn0RsHpontsLownIZmdFDk8lwM638992/L79C7M1IDsjW0RcCD5hXNSpVv/+QQTslF4VOIwUkq+6vQnLdwGxq0WLijZCLl7iNR7/BKsCX4ct3qswIKxQD3bAU2Vr62UApAwVFez1hMraDDvOnO5VfNUJavmv9lJFpFAmPuS6iYOQUEHszoimqm9ZmR7n7v2vFKmBzoFS/NbMvrFwIDAQAB",
+  "permissions": [
+    "tabs",
+    "scripting",
+    "debugger",
+    "nativeMessaging",
+    "storage",
+    "alarms"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content-script.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "action": {
+    "default_title": "Kreo Chrome Bridge",
+    "default_popup": "popup.html"
+  }
+}

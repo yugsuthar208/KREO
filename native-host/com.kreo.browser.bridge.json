@@ -1,0 +1,9 @@
+{
+  "name": "com.kreo.browser.bridge",
+  "description": "Kreo Neural OS Native Messaging Bridge Host",
+  "path": "C:\\Users\\yugsu\\Downloads\\IRIS-AI-main\\IRIS-AI-main\\native-host\\kreo-bridge-host.bat",
+  "type": "stdio",
+  "allowed_origins": [
+    "chrome-extension://ncbhjgdoangcjbdlfkldeoinbjijdfep/"
+  ]
+}

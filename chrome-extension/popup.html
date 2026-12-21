@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kreo Chrome Bridge</title>
+  <style>
+    body {
+      width: 280px;
+      margin: 0;
+      padding: 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: #09090b;
+      color: #fafafa;
+    }
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      border-bottom: 1px solid #27272a;
+      padding-bottom: 12px;
+      margin-bottom: 14px;
+    }
+    .title {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      color: #10b981;
+    }
+    .status-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 4px 8px;
+      border-radius: 9999px;
+      background: #064e3b;
+      color: #34d399;
+      margin-bottom: 12px;
+    }
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #10b981;
+      box-shadow: 0 0 8px #10b981;
+    }
+    .disconnected .status-dot {
+      background: #eab308;
+      box-shadow: 0 0 8px #eab308;
+    }
+    .disconnected {
+      background: #422006;
+      color: #fde047;
+    }
+    .info {
+      font-size: 11px;
+      color: #a1a1aa;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <span class="title">👁️ KREO NEURAL OS</span>
+  </div>
+  <div id="status" class="status-badge">
+    <div class="status-dot"></div>
+    <span id="status-text">CONNECTING TO KREO...</span>
+  </div>
+  <div class="info">
+    <p>This bridge enables Kreo to interact with your normal Chrome profile, preserving your existing Google, YouTube, and web sessions.</p>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

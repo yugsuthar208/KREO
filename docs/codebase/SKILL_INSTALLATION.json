@@ -1,0 +1,1255 @@
+[
+    {
+        "requested":  "agy-customizations",
+        "codexName":  "agy-customizations",
+        "source":  "C:\\Users\\yugsu\\.gemini\\antigravity\\builtin\\skills\\agy-customizations",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\agy-customizations",
+        "status":  "installed"
+    },
+    {
+        "requested":  "analyzing-video",
+        "codexName":  "analyzing-video",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\video-analyzer",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\analyzing-video",
+        "status":  "installed"
+    },
+    {
+        "requested":  "android-cli",
+        "codexName":  "android-cli",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\plugins\\android-cli-plugin\\skills",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\android-cli",
+        "status":  "installed"
+    },
+    {
+        "requested":  "antigravity-guide",
+        "codexName":  "antigravity-guide",
+        "source":  "C:\\Users\\yugsu\\.gemini\\antigravity\\builtin\\skills\\antigravity_guide",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\antigravity-guide",
+        "status":  "installed"
+    },
+    {
+        "requested":  "api-and-interface-design",
+        "codexName":  "api-and-interface-design",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\plugins\\agent-skills\\skills\\api-and-interface-design",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\api-and-interface-design",
+        "status":  "installed"
+    },
+    {
+        "requested":  "automation",
+        "codexName":  "automation",
+        "source":  "C:\\Users\\yugsu\\.gemini\\antigravity\\builtin\\skills\\automation",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\automation",
+        "status":  "installed"
+    },
+    {
+        "requested":  "browser-testing-with-devtools",
+        "codexName":  "browser-testing-with-devtools",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\plugins\\agent-skills\\skills\\browser-testing-with-devtools",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\browser-testing-with-devtools",
+        "status":  "installed"
+    },
+    {
+        "requested":  "chapter-writing",
+        "codexName":  "chapter-writing",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\chapter-writing",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\chapter-writing",
+        "status":  "installed"
+    },
+    {
+        "requested":  "character-management",
+        "codexName":  "character-management",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\character-management",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\character-management",
+        "status":  "installed"
+    },
+    {
+        "requested":  "ci-cd-and-automation",
+        "codexName":  "ci-cd-and-automation",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\plugins\\agent-skills\\skills\\ci-cd-and-automation",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\ci-cd-and-automation",
+        "status":  "installed"
+    },
+    {
+        "requested":  "code-review-and-quality",
+        "codexName":  "code-review-and-quality",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\plugins\\agent-skills\\skills\\code-review-and-quality",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\code-review-and-quality",
+        "status":  "installed"
+    },
+    {
+        "requested":  "code-simplification",
+        "codexName":  "code-simplification",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\plugins\\agent-skills\\skills\\code-simplification",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\code-simplification",
+        "status":  "installed"
+    },
+    {
+        "requested":  "context-engineering",
+        "codexName":  "context-engineering",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\plugins\\agent-skills\\skills\\context-engineering",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\context-engineering",
+        "status":  "installed"
+    },
+    {
+        "requested":  "debugging-and-error-recovery",
+        "codexName":  "debugging-and-error-recovery",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\plugins\\agent-skills\\skills\\debugging-and-error-recovery",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\debugging-and-error-recovery",
+        "status":  "installed"
+    },
+    {
+        "requested":  "deprecation-and-migration",
+        "codexName":  "deprecation-and-migration",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\plugins\\agent-skills\\skills\\deprecation-and-migration",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\deprecation-and-migration",
+        "status":  "installed"
+    },
+    {
+        "requested":  "design-md",
+        "codexName":  "design-md",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\plugins\\stitch-utilities\\skills\\design-md",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\design-md",
+        "status":  "installed"
+    },
+    {
+        "requested":  "documentation-and-adrs",
+        "codexName":  "documentation-and-adrs",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\plugins\\agent-skills\\skills\\documentation-and-adrs",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\documentation-and-adrs",
+        "status":  "installed"
+    },
+    {
+        "requested":  "doubt-driven-development",
+        "codexName":  "doubt-driven-development",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\plugins\\agent-skills\\skills\\doubt-driven-development",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\doubt-driven-development",
+        "status":  "installed"
+    },
+    {
+        "requested":  "enhance-prompt",
+        "codexName":  "enhance-prompt",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\plugins\\stitch-utilities\\skills\\enhance-prompt",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\enhance-prompt",
+        "status":  "installed"
+    },
+    {
+        "requested":  "frontend-design",
+        "codexName":  "frontend-design",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\plugins\\frontend-design-plugin\\skills\\frontend-design",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\frontend-design",
+        "status":  "installed"
+    },
+    {
+        "requested":  "frontend-ui-engineering",
+        "codexName":  "frontend-ui-engineering",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\plugins\\agent-skills\\skills\\frontend-ui-engineering",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\frontend-ui-engineering",
+        "status":  "installed"
+    },
+    {
+        "requested":  "generative_ui",
+        "codexName":  "generative-ui",
+        "source":  "C:\\Users\\yugsu\\.gemini\\antigravity\\builtin\\skills\\generative_ui",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\generative-ui",
+        "status":  "installed"
+    },
+    {
+        "requested":  "git-workflow-and-versioning",
+        "codexName":  "git-workflow-and-versioning",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\plugins\\agent-skills\\skills\\git-workflow-and-versioning",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\git-workflow-and-versioning",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-add-tests",
+        "codexName":  "gsd-add-tests",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-add-tests",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-add-tests",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-ai-integration-phase",
+        "codexName":  "gsd-ai-integration-phase",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-ai-integration-phase",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-ai-integration-phase",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-audit-fix",
+        "codexName":  "gsd-audit-fix",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-audit-fix",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-audit-fix",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-audit-milestone",
+        "codexName":  "gsd-audit-milestone",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-audit-milestone",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-audit-milestone",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-audit-uat",
+        "codexName":  "gsd-audit-uat",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-audit-uat",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-audit-uat",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-autonomous",
+        "codexName":  "gsd-autonomous",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-autonomous",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-autonomous",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-capture",
+        "codexName":  "gsd-capture",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-capture",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-capture",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-cleanup",
+        "codexName":  "gsd-cleanup",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-cleanup",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-cleanup",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-code-review",
+        "codexName":  "gsd-code-review",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-code-review",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-code-review",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-complete-milestone",
+        "codexName":  "gsd-complete-milestone",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-complete-milestone",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-complete-milestone",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-config",
+        "codexName":  "gsd-config",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-config",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-config",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-debug",
+        "codexName":  "gsd-debug",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-debug",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-debug",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-discuss-phase",
+        "codexName":  "gsd-discuss-phase",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-discuss-phase",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-discuss-phase",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-docs-update",
+        "codexName":  "gsd-docs-update",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-docs-update",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-docs-update",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-eval-review",
+        "codexName":  "gsd-eval-review",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-eval-review",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-eval-review",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-execute-phase",
+        "codexName":  "gsd-execute-phase",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-execute-phase",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-execute-phase",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-explore",
+        "codexName":  "gsd-explore",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-explore",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-explore",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-extract-learnings",
+        "codexName":  "gsd-extract-learnings",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-extract-learnings",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-extract-learnings",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-fast",
+        "codexName":  "gsd-fast",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-fast",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-fast",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-forensics",
+        "codexName":  "gsd-forensics",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-forensics",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-forensics",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-graphify",
+        "codexName":  "gsd-graphify",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-graphify",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-graphify",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-health",
+        "codexName":  "gsd-health",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-health",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-health",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-help",
+        "codexName":  "gsd-help",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-help",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-help",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-import",
+        "codexName":  "gsd-import",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-import",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-import",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-inbox",
+        "codexName":  "gsd-inbox",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-inbox",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-inbox",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-ingest-docs",
+        "codexName":  "gsd-ingest-docs",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-ingest-docs",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-ingest-docs",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-manager",
+        "codexName":  "gsd-manager",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-manager",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-manager",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-map-codebase",
+        "codexName":  "gsd-map-codebase",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-map-codebase",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-map-codebase",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-milestone-summary",
+        "codexName":  "gsd-milestone-summary",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-milestone-summary",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-milestone-summary",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-mvp-phase",
+        "codexName":  "gsd-mvp-phase",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-mvp-phase",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-mvp-phase",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-new-milestone",
+        "codexName":  "gsd-new-milestone",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-new-milestone",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-new-milestone",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-new-project",
+        "codexName":  "gsd-new-project",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-new-project",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-new-project",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-ns-context",
+        "codexName":  "gsd-ns-context",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-ns-context",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-ns-context",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-ns-ideate",
+        "codexName":  "gsd-ns-ideate",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-ns-ideate",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-ns-ideate",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-ns-manage",
+        "codexName":  "gsd-ns-manage",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-ns-manage",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-ns-manage",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-ns-project",
+        "codexName":  "gsd-ns-project",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-ns-project",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-ns-project",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-ns-review",
+        "codexName":  "gsd-ns-review",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-ns-review",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-ns-review",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-ns-workflow",
+        "codexName":  "gsd-ns-workflow",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-ns-workflow",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-ns-workflow",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-pause-work",
+        "codexName":  "gsd-pause-work",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-pause-work",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-pause-work",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-phase",
+        "codexName":  "gsd-phase",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-phase",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-phase",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-plan-phase",
+        "codexName":  "gsd-plan-phase",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-plan-phase",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-plan-phase",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-plan-review-convergence",
+        "codexName":  "gsd-plan-review-convergence",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-plan-review-convergence",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-plan-review-convergence",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-pr-branch",
+        "codexName":  "gsd-pr-branch",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-pr-branch",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-pr-branch",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-profile-user",
+        "codexName":  "gsd-profile-user",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-profile-user",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-profile-user",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-progress",
+        "codexName":  "gsd-progress",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-progress",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-progress",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-quick",
+        "codexName":  "gsd-quick",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-quick",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-quick",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-resume-work",
+        "codexName":  "gsd-resume-work",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-resume-work",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-resume-work",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-review",
+        "codexName":  "gsd-review",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-review",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-review",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-review-backlog",
+        "codexName":  "gsd-review-backlog",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-review-backlog",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-review-backlog",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-secure-phase",
+        "codexName":  "gsd-secure-phase",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-secure-phase",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-secure-phase",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-settings",
+        "codexName":  "gsd-settings",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-settings",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-settings",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-ship",
+        "codexName":  "gsd-ship",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-ship",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-ship",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-sketch",
+        "codexName":  "gsd-sketch",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-sketch",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-sketch",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-spec-phase",
+        "codexName":  "gsd-spec-phase",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-spec-phase",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-spec-phase",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-spike",
+        "codexName":  "gsd-spike",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-spike",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-spike",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-stats",
+        "codexName":  "gsd-stats",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-stats",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-stats",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-surface",
+        "codexName":  "gsd-surface",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-surface",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-surface",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-thread",
+        "codexName":  "gsd-thread",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-thread",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-thread",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-ui-phase",
+        "codexName":  "gsd-ui-phase",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-ui-phase",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-ui-phase",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-ui-review",
+        "codexName":  "gsd-ui-review",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-ui-review",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-ui-review",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-ultraplan-phase",
+        "codexName":  "gsd-ultraplan-phase",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-ultraplan-phase",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-ultraplan-phase",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-undo",
+        "codexName":  "gsd-undo",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-undo",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-undo",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-update",
+        "codexName":  "gsd-update",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-update",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-update",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-validate-phase",
+        "codexName":  "gsd-validate-phase",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-validate-phase",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-validate-phase",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-verify-work",
+        "codexName":  "gsd-verify-work",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-verify-work",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-verify-work",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-workspace",
+        "codexName":  "gsd-workspace",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-workspace",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-workspace",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsd-workstreams",
+        "codexName":  "gsd-workstreams",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsd-workstreams",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsd-workstreams",
+        "status":  "installed"
+    },
+    {
+        "requested":  "idea-refine",
+        "codexName":  "idea-refine",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\plugins\\agent-skills\\skills\\idea-refine",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\idea-refine",
+        "status":  "installed"
+    },
+    {
+        "requested":  "incremental-implementation",
+        "codexName":  "incremental-implementation",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\plugins\\agent-skills\\skills\\incremental-implementation",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\incremental-implementation",
+        "status":  "installed"
+    },
+    {
+        "requested":  "interview-me",
+        "codexName":  "interview-me",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\plugins\\agent-skills\\skills\\interview-me",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\interview-me",
+        "status":  "installed"
+    },
+    {
+        "requested":  "migrate-workflows",
+        "codexName":  "migrate-workflows",
+        "source":  "C:\\Users\\yugsu\\.gemini\\antigravity\\builtin\\skills\\migrate-workflows",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\migrate-workflows",
+        "status":  "installed"
+    },
+    {
+        "requested":  "observability-and-instrumentation",
+        "codexName":  "observability-and-instrumentation",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\plugins\\agent-skills\\skills\\observability-and-instrumentation",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\observability-and-instrumentation",
+        "status":  "installed"
+    },
+    {
+        "requested":  "performance-optimization",
+        "codexName":  "performance-optimization",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\plugins\\agent-skills\\skills\\performance-optimization",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\performance-optimization",
+        "status":  "installed"
+    },
+    {
+        "requested":  "permissioned-github",
+        "codexName":  "permissioned-github",
+        "source":  "C:\\Users\\yugsu\\.gemini\\antigravity\\builtin\\skills\\permissioned-github",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\permissioned-github",
+        "status":  "installed"
+    },
+    {
+        "requested":  "planning-and-task-breakdown",
+        "codexName":  "planning-and-task-breakdown",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\plugins\\agent-skills\\skills\\planning-and-task-breakdown",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\planning-and-task-breakdown",
+        "status":  "installed"
+    },
+    {
+        "requested":  "plot-structure",
+        "codexName":  "plot-structure",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\plot-structure",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\plot-structure",
+        "status":  "installed"
+    },
+    {
+        "requested":  "plugin",
+        "codexName":  "plugin",
+        "source":  "C:\\Users\\yugsu\\.gemini\\antigravity\\builtin\\skills\\plugin",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\plugin",
+        "status":  "installed"
+    },
+    {
+        "requested":  "ponytail",
+        "codexName":  "ponytail",
+        "source":  "",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\ponytail",
+        "status":  "already-installed"
+    },
+    {
+        "requested":  "ponytail-audit",
+        "codexName":  "ponytail-audit",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\ponytail-audit",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\ponytail-audit",
+        "status":  "installed"
+    },
+    {
+        "requested":  "ponytail-debt",
+        "codexName":  "ponytail-debt",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\ponytail-debt",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\ponytail-debt",
+        "status":  "installed"
+    },
+    {
+        "requested":  "ponytail-gain",
+        "codexName":  "ponytail-gain",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\ponytail-gain",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\ponytail-gain",
+        "status":  "installed"
+    },
+    {
+        "requested":  "ponytail-help",
+        "codexName":  "ponytail-help",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\ponytail-help",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\ponytail-help",
+        "status":  "installed"
+    },
+    {
+        "requested":  "ponytail-review",
+        "codexName":  "ponytail-review",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\ponytail-review",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\ponytail-review",
+        "status":  "installed"
+    },
+    {
+        "requested":  "prompt-lookup",
+        "codexName":  "prompt-lookup",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\prompt-lookup",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\prompt-lookup",
+        "status":  "installed"
+    },
+    {
+        "requested":  "prompt-master",
+        "codexName":  "prompt-master",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\prompt-master",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\prompt-master",
+        "status":  "installed"
+    },
+    {
+        "requested":  "remotion",
+        "codexName":  "remotion",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\plugins\\stitch-build\\skills\\remotion",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\remotion",
+        "status":  "installed"
+    },
+    {
+        "requested":  "revision-continuity",
+        "codexName":  "revision-continuity",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\revision-continuity",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\revision-continuity",
+        "status":  "installed"
+    },
+    {
+        "requested":  "security-and-hardening",
+        "codexName":  "security-and-hardening",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\plugins\\agent-skills\\skills\\security-and-hardening",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\security-and-hardening",
+        "status":  "installed"
+    },
+    {
+        "requested":  "shadcn-ui",
+        "codexName":  "shadcn-ui",
+        "source":  "",
+        "destination":  "C:\\Users\\yugsu\\.agents\\skills\\shadcn-ui",
+        "status":  "already-installed"
+    },
+    {
+        "requested":  "shipping-and-launch",
+        "codexName":  "shipping-and-launch",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\plugins\\agent-skills\\skills\\shipping-and-launch",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\shipping-and-launch",
+        "status":  "installed"
+    },
+    {
+        "requested":  "skill-lookup",
+        "codexName":  "skill-lookup",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\prompts-chat\\plugins\\claude\\prompts.chat\\skills\\skill-lookup",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\skill-lookup",
+        "status":  "installed"
+    },
+    {
+        "requested":  "source-driven-development",
+        "codexName":  "source-driven-development",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\plugins\\agent-skills\\skills\\source-driven-development",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\source-driven-development",
+        "status":  "installed"
+    },
+    {
+        "requested":  "spec-driven-development",
+        "codexName":  "spec-driven-development",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\plugins\\agent-skills\\skills\\spec-driven-development",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\spec-driven-development",
+        "status":  "installed"
+    },
+    {
+        "requested":  "stitch-loop",
+        "codexName":  "stitch-loop",
+        "source":  "",
+        "destination":  "C:\\Users\\yugsu\\.agents\\skills\\stitch-loop",
+        "status":  "already-installed"
+    },
+    {
+        "requested":  "stitch::code-to-design",
+        "codexName":  "stitch-code-to-design",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\plugins\\stitch-design\\skills\\code-to-design",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\stitch-code-to-design",
+        "status":  "installed"
+    },
+    {
+        "requested":  "stitch::extract-design-md",
+        "codexName":  "stitch-extract-design-md",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\plugins\\stitch-design\\skills\\extract-design-md",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\stitch-extract-design-md",
+        "status":  "installed"
+    },
+    {
+        "requested":  "stitch::extract-static-html",
+        "codexName":  "stitch-extract-static-html",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\plugins\\stitch-design\\skills\\extract-static-html",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\stitch-extract-static-html",
+        "status":  "installed"
+    },
+    {
+        "requested":  "stitch::generate-design",
+        "codexName":  "stitch-generate-design",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\plugins\\stitch-design\\skills\\generate-design",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\stitch-generate-design",
+        "status":  "installed"
+    },
+    {
+        "requested":  "stitch::manage-design-system",
+        "codexName":  "stitch-manage-design-system",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\plugins\\stitch-design\\skills\\manage-design-system",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\stitch-manage-design-system",
+        "status":  "installed"
+    },
+    {
+        "requested":  "stitch::react-components",
+        "codexName":  "stitch-react-components",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\plugins\\stitch-build\\skills\\react-components",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\stitch-react-components",
+        "status":  "installed"
+    },
+    {
+        "requested":  "stitch::react-native",
+        "codexName":  "stitch-react-native",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\plugins\\stitch-build\\skills\\react-native",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\stitch-react-native",
+        "status":  "installed"
+    },
+    {
+        "requested":  "stitch::upload-to-stitch",
+        "codexName":  "stitch-upload-to-stitch",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\plugins\\stitch-design\\skills\\upload-to-stitch",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\stitch-upload-to-stitch",
+        "status":  "installed"
+    },
+    {
+        "requested":  "story-init",
+        "codexName":  "story-init",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\story-init",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\story-init",
+        "status":  "installed"
+    },
+    {
+        "requested":  "story-maintenance",
+        "codexName":  "story-maintenance",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\story-maintenance",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\story-maintenance",
+        "status":  "installed"
+    },
+    {
+        "requested":  "taste-design",
+        "codexName":  "taste-design",
+        "source":  "",
+        "destination":  "C:\\Users\\yugsu\\.agents\\skills\\taste-design",
+        "status":  "already-installed"
+    },
+    {
+        "requested":  "test-driven-development",
+        "codexName":  "test-driven-development",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\plugins\\agent-skills\\skills\\test-driven-development",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\test-driven-development",
+        "status":  "installed"
+    },
+    {
+        "requested":  "ui-extension",
+        "codexName":  "ui-extension",
+        "source":  "C:\\Users\\yugsu\\.gemini\\antigravity\\builtin\\skills\\ui-extension",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\ui-extension",
+        "status":  "installed"
+    },
+    {
+        "requested":  "ui-plugin-navigation",
+        "codexName":  "ui-plugin-navigation",
+        "source":  "C:\\Users\\yugsu\\.gemini\\antigravity\\builtin\\skills\\ui-plugin-navigation",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\ui-plugin-navigation",
+        "status":  "installed"
+    },
+    {
+        "requested":  "using-agent-skills",
+        "codexName":  "using-agent-skills",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\plugins\\agent-skills\\skills\\using-agent-skills",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\using-agent-skills",
+        "status":  "installed"
+    },
+    {
+        "requested":  "video-to-skill",
+        "codexName":  "video-to-skill",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\video-to-skill",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\video-to-skill",
+        "status":  "installed"
+    },
+    {
+        "requested":  "worldbuilding",
+        "codexName":  "worldbuilding",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\story-skills-suite\\skills\\worldbuilding",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\worldbuilding",
+        "status":  "installed"
+    },
+    {
+        "requested":  "brandkit",
+        "codexName":  "brandkit",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\brandkit",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\brandkit",
+        "status":  "installed"
+    },
+    {
+        "requested":  "ckm:banner-design",
+        "codexName":  "ckm-banner-design",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\ckm-banner-design",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\ckm-banner-design",
+        "status":  "installed"
+    },
+    {
+        "requested":  "ckm:brand",
+        "codexName":  "ckm-brand",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\ckm-brand",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\ckm-brand",
+        "status":  "installed"
+    },
+    {
+        "requested":  "ckm:design",
+        "codexName":  "ckm-design",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\ckm-design",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\ckm-design",
+        "status":  "installed"
+    },
+    {
+        "requested":  "ckm:design-system",
+        "codexName":  "ckm-design-system",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\ckm-design-system",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\ckm-design-system",
+        "status":  "installed"
+    },
+    {
+        "requested":  "ckm:slides",
+        "codexName":  "ckm-slides",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\ckm-slides",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\ckm-slides",
+        "status":  "installed"
+    },
+    {
+        "requested":  "ckm:ui-styling",
+        "codexName":  "ckm-ui-styling",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\ckm-ui-styling",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\ckm-ui-styling",
+        "status":  "installed"
+    },
+    {
+        "requested":  "design-taste-frontend",
+        "codexName":  "design-taste-frontend",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\design-taste-frontend",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\design-taste-frontend",
+        "status":  "installed"
+    },
+    {
+        "requested":  "design-taste-frontend-v1",
+        "codexName":  "design-taste-frontend-v1",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\design-taste-frontend-v1",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\design-taste-frontend-v1",
+        "status":  "installed"
+    },
+    {
+        "requested":  "full-output-enforcement",
+        "codexName":  "full-output-enforcement",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\full-output-enforcement",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\full-output-enforcement",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gpt-taste",
+        "codexName":  "gpt-taste",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gpt-taste",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gpt-taste",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsap-core",
+        "codexName":  "gsap-core",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsap-core",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsap-core",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsap-frameworks",
+        "codexName":  "gsap-frameworks",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsap-frameworks",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsap-frameworks",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsap-performance",
+        "codexName":  "gsap-performance",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsap-performance",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsap-performance",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsap-plugins",
+        "codexName":  "gsap-plugins",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsap-plugins",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsap-plugins",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsap-react",
+        "codexName":  "gsap-react",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsap-react",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsap-react",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsap-scrolltrigger",
+        "codexName":  "gsap-scrolltrigger",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsap-scrolltrigger",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsap-scrolltrigger",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsap-timeline",
+        "codexName":  "gsap-timeline",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsap-timeline",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsap-timeline",
+        "status":  "installed"
+    },
+    {
+        "requested":  "gsap-utils",
+        "codexName":  "gsap-utils",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\gsap-utils",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\gsap-utils",
+        "status":  "installed"
+    },
+    {
+        "requested":  "high-end-visual-design",
+        "codexName":  "high-end-visual-design",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\high-end-visual-design",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\high-end-visual-design",
+        "status":  "installed"
+    },
+    {
+        "requested":  "image-to-code",
+        "codexName":  "image-to-code",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\image-to-code",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\image-to-code",
+        "status":  "installed"
+    },
+    {
+        "requested":  "imagegen-frontend-mobile",
+        "codexName":  "imagegen-frontend-mobile",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\imagegen-frontend-mobile",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\imagegen-frontend-mobile",
+        "status":  "installed"
+    },
+    {
+        "requested":  "imagegen-frontend-web",
+        "codexName":  "imagegen-frontend-web",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\imagegen-frontend-web",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\imagegen-frontend-web",
+        "status":  "installed"
+    },
+    {
+        "requested":  "industrial-brutalist-ui",
+        "codexName":  "industrial-brutalist-ui",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\industrial-brutalist-ui",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\industrial-brutalist-ui",
+        "status":  "installed"
+    },
+    {
+        "requested":  "karpathy-guidelines",
+        "codexName":  "karpathy-guidelines",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\karpathy-guidelines",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\karpathy-guidelines",
+        "status":  "installed"
+    },
+    {
+        "requested":  "minimalist-ui",
+        "codexName":  "minimalist-ui",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\minimalist-ui",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\minimalist-ui",
+        "status":  "installed"
+    },
+    {
+        "requested":  "powercontext",
+        "codexName":  "powercontext",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\powercontext",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\powercontext",
+        "status":  "installed"
+    },
+    {
+        "requested":  "redesign-existing-projects",
+        "codexName":  "redesign-existing-projects",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\redesign-existing-projects",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\redesign-existing-projects",
+        "status":  "installed"
+    },
+    {
+        "requested":  "reticle",
+        "codexName":  "reticle",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\reticle",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\reticle",
+        "status":  "installed"
+    },
+    {
+        "requested":  "stitch-design-taste",
+        "codexName":  "stitch-design-taste",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\stitch-design-taste",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\stitch-design-taste",
+        "status":  "installed"
+    },
+    {
+        "requested":  "ui-ux-pro-max",
+        "codexName":  "ui-ux-pro-max",
+        "source":  "C:\\Users\\yugsu\\.gemini\\config\\skills\\ui-ux-pro-max",
+        "destination":  "C:\\Users\\yugsu\\.codex\\skills\\ui-ux-pro-max",
+        "status":  "installed"
+    },
+    {
+        "requested":  "user_global",
+        "codexName":  "user-global",
+        "source":  "",
+        "destination":  "",
+        "status":  "not-a-skill"
+    },
+    {
+        "requested":  "AGENTS.md:",
+        "codexName":  "agents.md",
+        "source":  "",
+        "destination":  "",
+        "status":  "not-a-skill"
+    },
+    {
+        "requested":  "agent-skills",
+        "codexName":  "agent-skills",
+        "source":  "",
+        "destination":  "",
+        "status":  "not-a-skill"
+    },
+    {
+        "requested":  "android-cli-plugin",
+        "codexName":  "android-cli-plugin",
+        "source":  "",
+        "destination":  "",
+        "status":  "not-a-skill"
+    },
+    {
+        "requested":  "chrome-devtools-plugin",
+        "codexName":  "chrome-devtools-plugin",
+        "source":  "",
+        "destination":  "",
+        "status":  "not-a-skill"
+    },
+    {
+        "requested":  "frontend-design-plugin",
+        "codexName":  "frontend-design-plugin",
+        "source":  "",
+        "destination":  "",
+        "status":  "not-a-skill"
+    },
+    {
+        "requested":  "modern-web-guidance-plugin",
+        "codexName":  "modern-web-guidance-plugin",
+        "source":  "",
+        "destination":  "",
+        "status":  "not-a-skill"
+    },
+    {
+        "requested":  "stitch-build",
+        "codexName":  "stitch-build",
+        "source":  "",
+        "destination":  "",
+        "status":  "not-a-skill"
+    },
+    {
+        "requested":  "stitch-design",
+        "codexName":  "stitch-design",
+        "source":  "",
+        "destination":  "",
+        "status":  "not-a-skill"
+    },
+    {
+        "requested":  "stitch-utilities",
+        "codexName":  "stitch-utilities",
+        "source":  "",
+        "destination":  "",
+        "status":  "not-a-skill"
+    },
+    {
+        "requested":  "code-reviewer",
+        "codexName":  "code-reviewer",
+        "source":  "",
+        "destination":  "",
+        "status":  "not-a-skill"
+    },
+    {
+        "requested":  "security-auditor",
+        "codexName":  "security-auditor",
+        "source":  "",
+        "destination":  "",
+        "status":  "not-a-skill"
+    },
+    {
+        "requested":  "test-engineer",
+        "codexName":  "test-engineer",
+        "source":  "",
+        "destination":  "",
+        "status":  "not-a-skill"
+    },
+    {
+        "requested":  "web-performance-auditor",
+        "codexName":  "web-performance-auditor",
+        "source":  "",
+        "destination":  "",
+        "status":  "not-a-skill"
+    }
+]
